@@ -1,5 +1,5 @@
 # READ PRIOR TO USE
-This program has not been tested exhaustively. In fact, it has not been directly tested on all targeted games (as I do not own all of them.) **I highly recommend backing up saves prior to use.** I am not liable for any data loss/corruption nor bans/suspensions resulting from use of this program.
+This program has not been tested exhaustively. In fact, it has not been directly tested on all targeted games (as I do not own all of them). **I highly recommend backing up saves prior to use.** I am not liable for any data loss/corruption nor bans/suspensions resulting from use of this program.
 
 # Description
 Pokéswitch is a Pokémon save editor designed to run natively on the Nintendo Switch. It aims to support the following games:
